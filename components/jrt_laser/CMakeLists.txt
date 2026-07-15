@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "src/jrt_protocol.c"
+        "src/jrt_laser.c"
+        "src/jrt_laser_esp32.c"
+    INCLUDE_DIRS
+        "include"
+    PRIV_REQUIRES
+        driver
+        esp_timer
+)

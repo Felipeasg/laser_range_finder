@@ -1,0 +1,9 @@
+# Host test build output
+build/
+
+# ESP-IDF build output
+examples/**/build/
+examples/**/sdkconfig
+examples/**/sdkconfig.old
+managed_components/
+dependencies.lock

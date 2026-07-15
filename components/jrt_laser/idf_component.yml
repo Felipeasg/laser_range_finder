@@ -1,0 +1,7 @@
+version: "0.1.0"
+description: >
+  Blocking UART driver for JRT B87A series laser rangefinder modules
+  (frame codec, parser state machine, auto-recovery and power management).
+url: https://github.com/felipeasg/laser_range_finder
+dependencies:
+  idf: ">=4.4"
